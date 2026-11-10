@@ -470,9 +470,9 @@ SMODS.Joker{
         name = 'Natures Touch',
         text = {
             'Generates a {C:dark_edition}Negative{} lovers at ',
-            'the start of round. {C:spades}W{}{C:hearts}i{}{C:clubs}l{}{C:diamonds}d{} cards ', 
+            'the start of round. {C:attention}Wild{} cards ', 
             ' cannot be debuffed by suit blinds.',
-            'Scored {C:spades}w{}{C:hearts}i{}{C:clubs}l{}{C:diamonds}d{} cards give {X:red,C:white}X#1#{} ',
+            'Scored {C:attention}Wild{} cards give {X:red,C:white}X#1#{} ',
             'Mult when scored.'
         }
     },
@@ -1782,7 +1782,7 @@ SMODS.Joker{
     loc_txt = {
         name = 'Flush Cave',
         text = {
-            '{C:attention}Stone{} cards count as {C:spades}w{}{C:hearts}i{}{C:clubs}l{}{C:diamonds}d{} cards.'
+            '{C:attention}Stone{} cards count as {C:attention}Wild{} cards.'
         }
     },
     atlas = 'FlushCave',
@@ -1978,7 +1978,7 @@ SMODS.Joker{
     loc_txt = {
         name = 'Deadly Beast',
         text = {
-            'Gains {C:mult}+#1#{} mult per {C:spades}w{}{C:hearts}i{}{C:clubs}l{}{C:diamonds}d{} card scored.',
+            'Gains {C:mult}+#1#{} mult per {C:attention}Wild{} card scored.',
             '{C:inactive}(Currently {C:mult}+#3#{}{C:inactive} mult){}'
         }
     },
