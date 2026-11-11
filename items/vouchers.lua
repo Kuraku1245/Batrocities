@@ -455,6 +455,7 @@ SMODS.Voucher {
     unlocked = true,
     requires = { 'v_money_tree' },
     loc_vars = function(self, info_queue, card)
+		info_queue[#info_queue+1] = {key = 'btct_artcreditPiero', set = 'Other'}
         return { vars = { card.ability.extra.cap } }
     end,
     redeem = function(self, card)
