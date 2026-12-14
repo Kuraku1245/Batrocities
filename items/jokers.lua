@@ -4267,17 +4267,30 @@ SMODS.Joker{
     blueprint_compat = true,
     eternal_compat = true,
     perishable_compat = true,
-     config = { extra = { xmult = 3, type = 'Three of a Kind' } },
+     config = { extra = { xmult = 3, type = 'Three of a Kind', threes = {}, three_iterator = 1 } },
    loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.xmult, localize(card.ability.extra.type, 'poker_hands') } }
     end,
     calculate = function(self, card, context)
-        if context.individual and context.cardarea == G.play and next(context.poker_hands[card.ability.extra.type]) then
-            if (context.other_card:get_id() == 3 and context.other_card == context.scoring_hand[1]) or (context.other_card:get_id() == 3 and context.other_card == context.scoring_hand[2]) or (context.other_card:get_id() == 3 and context.other_card == context.scoring_hand[3]) then
-            return {
-                xmult = card.ability.extra.xmult
-            }
+        if context.before and context.scoring_hand then
+            card.ability.extra.threes = {}
+            card.ability.extra.three_iterator = 1
+            for _, scoring_card in ipairs(context.scoring_hand) do
+                if scoring_card:get_id() == 3 then
+                    table.insert(card.ability.extra.threes, scoring_card)
+                end
+            end
         end
+
+        if context.individual and context.cardarea == G.play and next(context.poker_hands[card.ability.extra.type]) then
+            if #card.ability.extra.threes >= 3 then
+                if context.other_card:get_id() == 3 and card.ability.extra.three_iterator <= 3 then
+                    card.ability.extra.three_iterator = card.ability.extra.three_iterator + 1
+                    return {
+                        xmult = card.ability.extra.xmult
+                    }
+                end
+            end
         end
     end
 }
