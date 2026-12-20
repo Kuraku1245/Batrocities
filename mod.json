@@ -9,9 +9,9 @@
 	"priority": 0,
 	"badge_colour": "7b62c1",
 	"badge_text_colour": "c4c4fb",
-	"version": "1.0.0",
+	"version": "1.0.2",
 	"dependencies": [
-		"Steamodded (>=1.0.0~BETA-0323b)", 
+		"Steamodded (>=1.1814.0)", 
 		"Lovely (*)", 
 		"Balatro (>=1.0.1o)"
     ]
