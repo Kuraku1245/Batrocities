@@ -11,7 +11,7 @@
 	"badge_text_colour": "c4c4fb",
 	"version": "1.0.2",
 	"dependencies": [
-		"Steamodded (>=1.1814.0)", 
+		"Steamodded (>=1.0.0~BETA-1814a)", 
 		"Lovely (*)", 
 		"Balatro (>=1.0.1o)"
     ]
