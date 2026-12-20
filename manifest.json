@@ -1,0 +1,10 @@
+{
+	"name": "Batrocities",
+	"description": "Inside joke mod for friends",
+	"version_number": "1.0.2",
+	"dependencies": [
+		"Steamodded-Steamodded-1.1814.0", 
+		"Thunderstore-lovely-0.9.0"
+    ],
+	"website_url": "https://github.com/Kuraku1245/Batrocities"
+}
