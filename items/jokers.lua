@@ -2259,10 +2259,10 @@ SMODS.Joker{
     loc_txt = {
         name = 'Spoon?',
         text = {
-        '{C:spades}Spade{} cards give {X:blue,C:white}X#2#{} Chips',
+        '{C:spades}Spade{} cards give {X:red,C:white}X#2#{} Mult',
         'per {C:red}Discard{} used this round.',
         'Resets after round.',
-        '{C:inactive}(Currently {X:blue,C:white}X#1#{}{C:inactive} Chips){}'
+        '{C:inactive}(Currently {X:red,C:white}X#1#{}{C:inactive} Mult){}'
         }
     },
     atlas = 'Spoon',
@@ -2277,13 +2277,13 @@ SMODS.Joker{
     eternal_compat = true,
     perishable_compat = true,
 
-    config = { extra = { xchips = 1, xchips_gain = 0.2 } },
+    config = { extra = { xmult = 1, xmult_gain = 0.1.5 } },
     loc_vars = function(self, info_queue, card)
-        return { vars = { card.ability.extra.xchips, card.ability.extra.xchips_gain } }
+        return { vars = { card.ability.extra.xmult, card.ability.extra.xmult_gain } }
     end,
     calculate = function(self, card, context)
         if context.pre_discard and not context.blueprint then
-            card.ability.extra.xchips = card.ability.extra.xchips + card.ability.extra.xchips_gain
+            card.ability.extra.xmult = card.ability.extra.xmult + card.ability.extra.xmult_gain
             return {
                 message = localize('k_upgrade_ex'),
             }
@@ -2291,12 +2291,12 @@ SMODS.Joker{
         if context.individual and context.cardarea == G.play then
             if context.other_card:is_suit("Spades") then
                 return {
-                    xchips = card.ability.extra.xchips
+                    xmult = card.ability.extra.xmult
                 }
             end
         end
         if context.end_of_round and context.cardarea == G.jokers then
-            card.ability.extra.xchips = 1
+            card.ability.extra.xmult = 1
             return {
                 message = localize('k_reset'),
             }
