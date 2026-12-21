@@ -9,7 +9,7 @@ Hi guys it me Floppr(and me Kuraku)
 If you wish to use our code, you are allowed to but please credit us (or batrocities) somewhere, either in mod or just in the file.
 If you wish to use our art, you can only use it in private, so do not release projects with our art pretty please.
 
-#(NO AI WAS USED, PURE HUMAN STUPIDITY ONLY)
+(NO AI WAS USED, PURE HUMAN STUPIDITY ONLY)
 
 CREDITS:
 
