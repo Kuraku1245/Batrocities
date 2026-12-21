@@ -2277,7 +2277,7 @@ SMODS.Joker{
     eternal_compat = true,
     perishable_compat = true,
 
-    config = { extra = { xmult = 1, xmult_gain = 0.1.5 } },
+    config = { extra = { xmult = 1, xmult_gain = 0.15 } },
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.xmult, card.ability.extra.xmult_gain } }
     end,
