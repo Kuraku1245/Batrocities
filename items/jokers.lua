@@ -4530,7 +4530,7 @@ SMODS.Joker{
    blueprint_compat = true,
    eternal_compat = true,
    perishable_compat = true,
-   config = { extra = { xmult = 4 }, },
+   config = { extra = { xmult = 3 }, },
    loc_vars = function(self, info_queue, card)
        return { vars = { card.ability.extra.xmult} }
    end,
